@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ambayo Jonathan's Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="slide-down">
+    <h1>Welcome to my Website</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="fade-in">
+      <h2>Ambayo Jonathan's Portfolio</h2>
+      <p class="quote">Man of less words 🤫<br>🍂🍃Falling for you🍂🍃<br>Stressed, blessed, and coffee obsessed ☕️ 🌟</p>
+      <button onclick="contactScroll()" class="glow-button">Contact Me</button>
+    </section>
+
+    <section id="about" class="fade-in delay">
+      <h2>About Me</h2>
+      <p>Just a guy with calm vibes and a coffee cup. Creative and lowkey, but always pushing forward.</p>
+    </section>
+
+      </section><section id="gallery" class="fade-in delay">
+  <h2>Gallery</h2>
+  <div class="gallery">
+   <img src="photos/429f049e-5269-41f2-86ef-3782cd5a2cb2.jpg" id="photo">
+    <img src="photos/fdbaf367-9aaf-45c7-9a49-76a04846dc22.jpg" alt="Photo 3">
+    <img src="" id="photo1">
+  </div>
+</section>
+
+
+    <section id="contact" class="fade-in delay">
+      <h2>Contact</h2>
+      <p>You can reach me through my socials or email.</p>
+      <p>Email: <a href="mailto:ambayojonathan991@gmail.com"</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Ambayo Jonathan. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js">
+    
+  /* ===== Gallery Styles ===== */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.gallery img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.gallery img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+
